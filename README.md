@@ -14,20 +14,26 @@ I'm strengthening my skills in C, Embedded C, microcontrollers, digital design, 
 - IoT and Sensor-Based Systems
 - Linux and RTOS fundamentals
 
-## Priority Electronics & Embedded Projects
+## 1. Electronics & Embedded Systems Projects
 
 | Project | What it demonstrates | Technologies |
 |---|---|---|
 | [UART Controller in Verilog](https://github.com/mrpatil1260/uart-controller-verilog) | UART transmitter, receiver, baud-rate generator and loopback verification | Verilog HDL, Icarus Verilog |
 | [Footstep-Based Piezoelectric Power Generation](https://github.com/mrpatil1260/Footstep-Based-Piezoelectric-Power-Generation) | Arduino-based energy-harvesting prototype and voltage monitoring | Arduino Uno, Embedded C, LCD |
 
-## Additional Software Projects
+## 2. C Programming Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [ATM Banking Management System](https://github.com/mrpatil1260/atm-banking-management-system) | Menu-driven banking application using structures, pointers and dynamic memory allocation | C |
+| [Largest Number](https://github.com/mrpatil1260/Largestnumber) | C programming practice repository | C |
+
+## 3. Software, Backend & AI Projects
 
 | Project | Description | Technologies |
 |---|---|---|
 | [AI Knowledge Assistant](https://github.com/mrpatil1260/ai-knowledge-assistant) | PDF question-answering application using retrieval-augmented generation | Python, Streamlit, ChromaDB, Groq |
 | [Blood Bank Management System](https://github.com/mrpatil1260/bloodbankmanagementsystem) | Backend-oriented application for blood bank management | Java, Spring Boot, MySQL |
-| [ATM Banking Management System](https://github.com/mrpatil1260/atm-banking-management-system) | Menu-driven banking application using dynamic memory allocation | C |
 
 ## Technical Skills
 
