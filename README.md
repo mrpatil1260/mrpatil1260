@@ -1,10 +1,10 @@
 # Hi, I'm Prasad Patil 👋
 
-Electronics and Communication Engineering graduate with an interest in **Embedded Systems, Firmware Development, Digital Design, and IoT**. I enjoy working close to hardware, understanding how systems communicate, and building practical engineering projects.
+Electronics and Communication Engineering graduate focused on **Embedded Systems, Firmware Development, Digital Design, and IoT**. I enjoy working close to hardware, understanding how systems communicate, and building practical engineering projects.
 
-I'm currently strengthening my skills in C, Embedded C, microcontrollers, digital design, and Linux while continuing to explore software and AI-based applications.
+I'm strengthening my skills in C, Embedded C, microcontrollers, digital design, and Linux, with a strong interest in entry-level embedded and electronics engineering roles.
 
-## Areas of Interest
+## Primary Focus
 
 - Embedded Systems and Firmware Development
 - C and Embedded C Programming
@@ -12,21 +12,27 @@ I'm currently strengthening my skills in C, Embedded C, microcontrollers, digita
 - UART, SPI, I2C and Serial Communication
 - Verilog HDL and Digital Design
 - IoT and Sensor-Based Systems
-- Linux and Backend Development
+- Linux and RTOS fundamentals
 
-## Featured Projects
+## Priority Electronics & Embedded Projects
+
+| Project | What it demonstrates | Technologies |
+|---|---|---|
+| [UART Controller in Verilog](https://github.com/mrpatil1260/uart-controller-verilog) | UART transmitter, receiver, baud-rate generator and loopback verification | Verilog HDL, Icarus Verilog |
+| [Footstep-Based Piezoelectric Power Generation](https://github.com/mrpatil1260/Footstep-Based-Piezoelectric-Power-Generation) | Arduino-based energy-harvesting prototype and voltage monitoring | Arduino Uno, Embedded C, LCD |
+
+## Additional Software Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| [UART Controller in Verilog](https://github.com/mrpatil1260/uart-controller-verilog) | UART transmitter, receiver, baud-rate generator and self-checking loopback testbench | Verilog HDL, Icarus Verilog |
-| [Footstep-Based Piezoelectric Power Generation](https://github.com/mrpatil1260/Footstep-Based-Piezoelectric-Power-Generation) | Arduino-based energy harvesting and voltage monitoring prototype | Arduino Uno, Embedded C, LCD |
 | [AI Knowledge Assistant](https://github.com/mrpatil1260/ai-knowledge-assistant) | PDF question-answering application using retrieval-augmented generation | Python, Streamlit, ChromaDB, Groq |
 | [Blood Bank Management System](https://github.com/mrpatil1260/bloodbankmanagementsystem) | Backend-oriented application for blood bank management | Java, Spring Boot, MySQL |
+| [ATM Banking Management System](https://github.com/mrpatil1260/atm-banking-management-system) | Menu-driven banking application using dynamic memory allocation | C |
 
 ## Technical Skills
 
-**Programming:** C, C++, Java, Python  
-**Embedded & Digital:** Arduino, Verilog HDL, UART  
+**Programming:** C, C++, Embedded C, Java, Python  
+**Embedded & Digital:** Arduino, Verilog HDL, UART, sensor interfacing  
 **Software & Tools:** Git, GitHub, Linux, Spring Boot, MySQL, Streamlit
 
 ## Connect
